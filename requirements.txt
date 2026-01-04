@@ -4,3 +4,5 @@ torch
 torchvision
 scikit-learn
 Pillow
+pandas
+seaborn
