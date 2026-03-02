@@ -1,0 +1,12 @@
+{
+  "class_to_idx": {
+    "not_mango": 0,
+    "mango": 1
+  },
+  "config": {
+    "batch": 32,
+    "lr": 0.0003,
+    "wd": 0.0
+  },
+  "test_acc": 0.999793908861919
+}
