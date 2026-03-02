@@ -1,0 +1,30 @@
+{
+  "grading_root": "/Users/sraveendran/Documents/RP/datasets/Dataset/Grading_dataset",
+  "total_images": 2324,
+  "overall_accuracy_assuming_all_mango": 1.0,
+  "per_grade": {
+    "Grade A (Highest)": {
+      "num_images": 1215,
+      "accuracy_assuming_all_mango": 1.0,
+      "predicted_mango_rate": 1.0,
+      "avg_mango_probability": 0.9999995818353975
+    },
+    "Grade B (Middle)": {
+      "num_images": 347,
+      "accuracy_assuming_all_mango": 1.0,
+      "predicted_mango_rate": 1.0,
+      "avg_mango_probability": 0.999999970111792
+    },
+    "Grade C (Lowest)": {
+      "num_images": 762,
+      "accuracy_assuming_all_mango": 1.0,
+      "predicted_mango_rate": 1.0,
+      "avg_mango_probability": 0.9999863039946618
+    }
+  },
+  "outputs": {
+    "predictions_csv": "outputs/MobileNetV3_MangoBinary/grading_eval/grading_predictions.csv",
+    "confusion_matrix_png": "outputs/MobileNetV3_MangoBinary/grading_eval/grading_confusion_matrix.png",
+    "mango_rate_by_grade_png": "outputs/MobileNetV3_MangoBinary/grading_eval/mango_rate_by_grade.png"
+  }
+}
