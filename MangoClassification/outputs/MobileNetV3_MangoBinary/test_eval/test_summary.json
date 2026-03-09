@@ -1,0 +1,27 @@
+{
+  "test_root": "/Users/sraveendran/Documents/RP/datasets/Dataset/fruits-360/Test",
+  "model_type": "pth",
+  "model_path": "outputs/MobileNetV3_MangoBinary/best_mango_binary.pth",
+  "total_images": 85832,
+  "overall_accuracy": 0.99882328269177,
+  "per_class": {
+    "not_mango": {
+      "num_images": 85422,
+      "accuracy": 0.9988176348013392,
+      "predicted_mango_rate": 0.0011823651986607665,
+      "avg_mango_probability": 0.0014178219643447832
+    },
+    "mango": {
+      "num_images": 410,
+      "accuracy": 1.0,
+      "predicted_mango_rate": 1.0,
+      "avg_mango_probability": 0.9998215759672769
+    }
+  },
+  "outputs": {
+    "predictions_csv": "outputs/MobileNetV3_MangoBinary/test_eval/test_predictions.csv",
+    "confusion_matrix_png": "outputs/MobileNetV3_MangoBinary/test_eval/test_confusion_matrix.png",
+    "predicted_mango_rate_by_true_class_png": "outputs/MobileNetV3_MangoBinary/test_eval/predicted_mango_rate_by_true_class.png",
+    "classification_report_txt": "outputs/MobileNetV3_MangoBinary/test_eval/test_classification_report.txt"
+  }
+}

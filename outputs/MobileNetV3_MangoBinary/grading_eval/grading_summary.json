@@ -7,19 +7,19 @@
       "num_images": 1215,
       "accuracy_assuming_all_mango": 1.0,
       "predicted_mango_rate": 1.0,
-      "avg_mango_probability": 0.9999995818353975
+      "avg_mango_probability": 0.9997638015590087
     },
     "Grade B (Middle)": {
       "num_images": 347,
       "accuracy_assuming_all_mango": 1.0,
       "predicted_mango_rate": 1.0,
-      "avg_mango_probability": 0.999999970111792
+      "avg_mango_probability": 0.9999991261993431
     },
     "Grade C (Lowest)": {
       "num_images": 762,
       "accuracy_assuming_all_mango": 1.0,
       "predicted_mango_rate": 1.0,
-      "avg_mango_probability": 0.9999863039946618
+      "avg_mango_probability": 0.9999867311612828
     }
   },
   "outputs": {
